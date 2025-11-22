@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SayanDas Landing Page</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Google Fonts - Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Oswald:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+
+    <style>
+        /* global */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Montserrat", "Inter", sans-serif;
+            overflow-x: hidden;
+        }
+
+        /* custom css */
+
+        hr {
+            padding: 7px;
+            margin: 0;
+            background-color: rgb(184, 51, 24);
+            opacity: 1 !important;
+
+        }
+
+        .container {
+            margin-top: 40px;
+        }
+
+        /* hero section or heading */
+        .hero-section {
+            word-break: break-word;
+            transition: box-shadow 0.1s ease-in-out;
+            font-style: normal;
+            text-align: center;
+            color: rgb(11, 83, 244);
+        }
+
+        .head1 p {
+            font-size: 70px;
+            font-weight: 700;
+            line-height: 66px;
+        }
+
+        .head2 p span {
+            font-size: 22px;
+            font-weight: 400;
+            line-height: 38.4px;
+        }
+
+        /* trading book access */
+        .left-body {
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            text-align: center;
+        }
+
+        .left-body img {
+            object-fit: contain;
+        }
+
+        .part1 p {
+            color: rgba(39, 118, 168, 1);
+            font-size: 30px;
+            font-weight: 700;
+            align-items: center;
+            text-align: center;
+        }
+
+
+        .styled-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .styled-list li {
+            display: flex;
+            align-items: flex-start;
+        }
+
+        .styled-list li i {
+            font-size: 20px;
+            margin: 5px 3px 0 10px;
+        }
+
+        .styled-list li p {
+            margin: 0;
+            font-size: 20px;
+            line-height: 33px;
+            color: #585858;
+        }
+
+        .instant-access {
+            display: flex;
+            flex-direction: column;
+            position: relative;
+            justify-content: space-between;
+            grid-template-columns: repeat(12, 1fr);
+            background-color: rgb(240, 250, 254);
+            border-radius: 7px;
+            border: 3px solid rgb(39, 118, 168);
+            column-gap: unset !important;
+            padding: 10px 20px 10px 20px;
+        }
+
+        .access-button {
+            font-family: Oswald;
+            display: flex !important;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            border: 2px solid rgb(13, 37, 81);
+            text-align: center;
+            word-break: break-word;
+            transition: 0.3s;
+            text-decoration: none;
+            color: rgb(13, 37, 81);
+            width: 100%;
+            padding: 15px 20px;
+            font-size: 30px;
+            background: rgb(251, 181, 0);
+            font-weight: 400;
+            border-radius: 3px;
+        }
+
+        .access-button div {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* meet sayan */
+        .meet-sayan {
+            border-radius: 10px;
+            background-color: rgb(240, 250, 255);
+            padding: 20px;
+        }
+
+        .meet-sayan h3 {
+            font-size: 45px;
+            color: #2776a8;
+            font-weight: 600;
+            line-height: 38.4px;
+        }
+
+        .meet-sayan p {
+            font-size: 20px;
+            color: #585858;
+            font-weight: 500;
+            line-height: 40px;
+            padding: 0 30px 20px 0;
+        }
+
+        .styled-list1 {
+            display: flex;
+        }
+
+        .styled-list1 i {
+            margin: 5px 3px 0 10px;
+            color: rgb(39, 118, 168);
+        }
+
+        .img4 {
+            max-width: 100%;
+            border-radius: 10px;
+        }
+
+        /* trading-images */
+        .images {
+            box-shadow: rgba(0, 0, 0, 0.2) 0px 1px 5px 0px;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+        }
+
+        .images p {
+            font-weight: bold;
+            text-align: center;
+        }
+
+        /* footer */
+        .footer {
+            text-align: center;
+
+        }
+
+        .footer p {
+            color: #585858;
+            line-height: 30px;
+        }
+
+        .links a {
+            text-decoration: none;
+            color: #000000;
+        }
+
+        .links a:hover {
+            text-decoration: underline;
+        }
+
+        /* media section */
+        @media (min-width: 768px) and (max-width: 2180px) {
+            .hidden-btn {
+                display: none !important;
+            }
+
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                margin-top: 10px;
+            }
+
+            .head1 p {
+                font-size: 35px;
+                line-height: 30px;
+                font-weight: bolder;
+            }
+
+            .head2 p span {
+                font-size: 20px;
+                line-height: 10px !important;
+                font-weight: 100;
+            }
+
+            .left-body {
+                flex-direction: column;
+                text-align: center;
+                align-items: center;
+                justify-content: center;
+
+            }
+
+            .img2,
+            .img3 {
+                display: none !important;
+            }
+
+            .access-button {
+                font-size: 23px;
+                margin: 10px 0 10px 0;
+                padding: 5px;
+            }
+
+            .instant-access {
+                padding: 5px;
+            }
+
+            .part1 span {
+                font-size: 33px;
+                line-height: 30px;
+            }
+
+            .styled-list li p {
+                font-size: 16px;
+            }
+
+            .meet-sayan h3 {
+                font-size: 32px;
+                line-height: 28.8px;
+            }
+
+            .meet-sayan p {
+                font-size: 16px;
+                line-height: 30px;
+                padding-right: 0;
+            }
+
+            .meet-sayan-left{
+                padding: 0;
+            }
+
+            .images {
+                text-align: center;
+                margin: 1px;
+                padding: 10px 5px 10px 5px;
+            }
+
+            .images-heading {
+                line-height: 20px !important;
+            }
+
+            .images-heading span {
+                font-size: 24px;
+            }
+
+            .footer p {
+                font-size: 14px;
+                line-height: 20px;
+            }
+
+        }
+    </style>
+
+<body>
+
+    <hr>
+
+    <!-- /* hero section or heading */ -->
+    <section>
+        <div class="container">
+            <div class="row">
+                <div class="col hero-section">
+                    <div class="head1">
+                        <p>Tried Of Getting Your Stoplosses Hunted Continuously ???</p>
+                    </div>
+                    <div class="head2">
+                        <p><span style="color: rgba(45, 45, 45, 1);">Develop an exact approach to earn consistently
+                                through trading <strong><u class="fw-bold">In just 8 Weeks!</u></strong> </span></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- /* trading book access */ -->
+    <section>
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-12 col-md-6 left-body">
+                    <div>
+                        <img src="Images/670df7ce636d6_Untitleddesign1veryhighquality.png" width="304"
+                            class="img-fluid img1 px-3">
+                        <img src="Images/670df7ce636d6_Untitleddesign1veryhighquality.png" width="304"
+                            class="img-fluid img1 px-3 mt-4 img2">
+                    </div>
+                    <a href="#" class="access-button hidden-btn">
+                        <div>Get Access Now At Just Rs 19!</div>
+                    </a>
+                    <div><img src="Images/65289276d6951_bluearrows1-transparent.gif" width="150" class="img-fluid img3">
+                    </div>
+                </div>
+                <div class="col-sm-12 col-md-6 right-body">
+                    <div class="instant-access">
+                        <div class="part1">
+                            <p><span>Get Instant Access Now!</span></p>
+                        </div>
+                        <div class="part2">
+
+                            <ul class="styled-list">
+                                <li>
+                                    <i class="fa-solid fa-check"></i>
+                                    <p>
+                                        <strong>Gain clarity on financial goals</strong> to stay focused and
+                                        motivated in your trading.
+                                        <strong>Stent profits without relying on luck.</strong>
+                                    </p>
+                                </li>
+
+                                <li>
+                                    <i class="fa-solid fa-check"></i>
+                                    <p>
+                                        Master proven strategies for
+                                        <strong>consistent profits without relying on luck.</strong>
+                                    </p>
+                                </li>
+
+                                <li>
+                                    <i class="fa-solid fa-check"></i>
+                                    <p>
+                                        Transform your trading into a
+                                        <strong>stress-free income stream</strong> through longer time frames.
+                                    </p>
+                                </li>
+
+                                <li>
+                                    <i class="fa-solid fa-check"></i>
+                                    <p>
+                                        Enhance risk management skills to
+                                        <strong>protect your capital and maximize returns.</strong>
+                                    </p>
+                                </li>
+
+                                <li>
+                                    <i class="fa-solid fa-check"></i>
+                                    <p>
+                                        Balance trading with your career for
+                                        <strong>sustainable growth and financial freedom.</strong>
+                                    </p>
+                                </li>
+                            </ul>
+
+                            <div>
+                                <a href="#" class="access-button">
+                                    <div>Get Access Now At Just Rs 19!</div>
+                                </a>
+                            </div>
+                            <div>
+                                <ul class="styled-list">
+                                    <li>
+                                        <i class="fa-solid fa-lock"
+                                            style="color: rgb(39, 118, 168); font-size: 15px;"></i>
+                                        <p style="line-height: 20px;"><span
+                                                style="color: rgba(0, 0, 0, 1); font-size: 15px !important;">By
+                                                providing us with your
+                                                information you are consenting to the collection and use of your
+                                                information in accordance with our Terms of Service and
+                                                Privacy
+                                                Policy.</span>
+                                        </p>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- /* meet sayan */ -->
+    <section>
+        <div class="container">
+            <div class="row meet-sayan">
+                <div class="col-sm-12 col-md-7 meet-sayan-left">
+                    <h3>Meet Sayan</h3>
+                    <p>I'm Sayan Das, a swing and positional trader and coach specializing in institutional trading,
+                        with over five years of experience. While working as a research analyst, I realized that
+                        providing tips is different from trading with your own capital. It’s not realistic to expect
+                        daily profits; instead, following a solid trading system can lead to consistent gains.</p>
+                    <p>Many traders rely on tips without understanding their own trading style, which can be a big
+                        mistake. After leaving my job, I focused on indicator-based trading but faced losses and a
+                        lack
+                        of confidence. I then explored price action trading but still lost money due to outdated
+                        methods.</p>
+                    <p>Finally, I discovered institutional blueprints, which gave me clarity and helped me profit
+                        consistently. Now, I’m passionate about coaching others to find their own path to success in
+                        trading.</p>
+                </div>
+                <div class="col-sm-12 col-md-5">
+                    <img src="Images/66fa510d9220b_Untitleddesign86.png" width="419" class="img4">
+                    <div>
+                        <ul class="styled-list mt-3">
+                            <li>
+                                <i class="fas fa-paper-plane" style="color: #2776a8;"></i>
+                                <p><span style="color: rgba(0, 0, 0, 1)"><strong>Generated 50% profit</strong> of my
+                                        capital
+                                        in just 1 year.</span></p>
+                            </li>
+                            <li>
+                                <i class="fas fa-paper-plane" style="color: #2776a8;"></i>
+                                <p><span style="color: rgba(0, 0, 0, 1)">Expert at<strong> identifying significant
+                                            market
+                                            movements and maximizing returns.</strong></span></p>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <a href="#" class="access-button">
+                    <div>Get Access Now At Just Rs 19!</div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- /* trading-images */ -->
+    <section>
+        <div class="container">
+            <div class="row row-col-3 images">
+                <p style="text-align: center; align-items: center; font-size: 40px; font-weight: 700; line-height: 55px;"
+                    class="images-heading"><span>Here Are Some Amazing Moves I Captured:</span></p>
+                <div class="col-sm-12 col-md-4">
+                    <img src="Images/67027fe32a730_BDL_2024-09-29_13-55-02.png" width="255" class="img-fluid">
+                    <p><u>78% profit on BDL stock</u></p>
+                </div>
+                <div class="col-sm-12 col-md-4">
+                    <img src="Images/6702850837bed_coromondal_2022-01-31_16-21-00.png" width="255" class="img-fluid">
+                    <p><u>15% profit on Coromondal Inter</u></p>
+                </div>
+                <div class="col-sm-12 col-md-4">
+                    <img src="Images/67027f7227401_NEWGEN_2024-09-29_13-44-50.png" width="255" class="img-fluid">
+                    <p><u>30% profit on Newgen Software</u></p>
+                </div>
+                <div class="col-sm-12 col-md-4">
+                    <img src="Images/6702805a502c4_SKIPPER_2024-09-29_13-46-51.png" width="255" class="img-fluid">
+                    <p><u>13% profit on Skipper</u></p>
+                </div>
+                <div class="col-sm-12 col-md-4">
+                    <img src="Images/6702802999858_SHYAMMETL_2024-09-29_13-49-13.png" width="255" class="img-fluid">
+                    <p><u>18% profit on Shyam Metallics</u></p>
+                </div>
+                <div class="col-sm-12 col-md-4">
+                    <img src="Images/670280850bc91_VIJAYA_2024-09-29_13-58-32.png" width="255" class="img-fluid">
+                    <p><u>32% profit on Vijaya</u></p>
+                </div>
+                <a href="#" class="access-button">
+                    <div>Get Access Now At Just Rs 19!</div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- footer -->
+    <section>
+        <div class="container footer">
+            <div class="row">
+                <div class="col">
+                    <p style="margin-bottom: 0;">Copyright © 2023 ZorroGym</p>
+                    <p class="links">
+                        <a href="google.com"><span>Privacy Policy</span></a><span> | </span>
+                        <a href="google.com"><span>Terms &amp; Conditions</span></a><span> | </span>
+                        <a href="google.com"><span>Refund Policy</span></a><span> | </span>
+                        <a href="google.com"><span>Contact Us&nbsp;</span></a>
+                    </p>
+                    <p><span>This site is not a part of the Facebook™ website or Facebook™ Inc. Additionally, This site
+                            is NOT endorsed by Facebook™ in any way. FACEBOOK™ is a trademark of FACEBOOK™, Inc. As
+                            stipulated by law, we can not and do not make any guarantees about your ability to get
+                            results or earn any money with my ideas, information, tools or strategies. I just want to
+                            help you by giving great content, direction and strategies that worked well for me and my
+                            students and that I believe can help you move forward. All of my terms, privacy policies and
+                            disclaimers for this program and website can be accessed via the links. I feel transparency
+                            is important and I hold ourselves (you & me) to a high standard of integrity. Thanks for
+                            stopping by. I hope this training and content brings you a lot of value & results.</span>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
